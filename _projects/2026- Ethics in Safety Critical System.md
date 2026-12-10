@@ -6,8 +6,6 @@ technologies:
 image: assets/images/Boeing_iamge.webp
 ---
 
-# The Boeing 737 MAX Crisis: An Ethical Analysis
-
 ## 1. Background
 
 The Boeing 737 MAX was developed as an updated version of Boeing's existing 737 aircraft. One major change was the installation of larger engines, which affected the aircraft's handling characteristics. To address this, Boeing introduced the Maneuvering Characteristics Augmentation System (MCAS), a flight-control system designed to automatically adjust the horizontal stabilizer.
@@ -49,5 +47,12 @@ At the individual level, engineers should receive ethics training, document safe
 ## 6. Conclusion
 
 The Boeing 737 MAX crisis demonstrates how technical problems can be worsened by organizational pressure, inadequate communication, and weaknesses in regulatory oversight. Responsibility extended beyond the engineers who worked on MCAS to Boeing management and the FAA. The ASME Code of Ethics makes clear that public safety must come before financial incentives or organizational loyalty. Preventing similar disasters requires stronger oversight, accountability, transparency, and a culture where safety concerns are taken seriously.
+
+## References
+1. U.S. Department of Transportation, Office of Inspector General. (2020, June 29). Timeline of activities leading to the certification of the Boeing 737 MAX 8 aircraft and actions taken after the October 2018 Lion Air accident (Report No. AV2020037).
+
+2. National Transportation Safety Board. (2019, September 19). Assumptions used in the safety assessment process and the effects of multiple alerts and indications on pilot performance (Safety Recommendation Report ASR-19-01).
+
+3. American Society of Mechanical Engineers. Code of ethics of engineers.
 
 
