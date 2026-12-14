@@ -13,7 +13,7 @@ As part of MAE 4272, I worked with a team to design, manufacture, and experiment
 The design process involved evaluating airfoil performance, calculating the blade's pitch distribution, and assessing structural limitations before manufacturing. We selected an angle of attack of approximately 8° based on the lift-to-drag characteristics of the NACA 4412 airfoil. Using the expected variation in relative wind velocity along the blade span, I calculated the required pitch angles at 20 radial stations to maintain a consistent angle of attack. We also evaluated the expected torque and root bending stress to ensure the printed blades could withstand anticipated operating loads. The final blades were manufactured using 3D printing in Accura 25 material.
 
 <div class="image-row">
-  <img src="{{ 'assets/images/Blade_Design_.png' | relative_url }}" alt="Wind turbine blade CAD model">
+  <img src="{{ 'assets/images/Blade_Design.png' | relative_url }}" alt="Wind turbine blade CAD model">
 </div>
 
 ## Experimental Testing
