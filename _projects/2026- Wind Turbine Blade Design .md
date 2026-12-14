@@ -3,7 +3,7 @@ layout: project
 title: Wind Turbine Blade Design
 description: Aerodynamic design, structural analysis, and experimental testing of wind turbine blades
 technologies: [Aerodynamic Design, Structural Analysis, 3D Printing, Wind Tunnel Testing, LabVIEW]
-image: assets/images/Blade_Design.jpg
+image: assets/images/Blade_Design.png
 ---
 
 As part of MAE 4272, I worked with a team to design, manufacture, and experimentally evaluate a set of small-scale wind turbine blades. The objective was to maximize power generation under varying wind conditions, with a particular focus on a design wind speed of 5 m/s. Using a Weibull distribution to characterize the expected wind conditions, we selected a target rotational speed of 1,880 RPM and designed a 6-inch blade around a NACA 4412 airfoil. The design incorporated blade taper, twist, and camber to improve aerodynamic performance while satisfying geometric, material, and equipment constraints.
@@ -13,7 +13,7 @@ As part of MAE 4272, I worked with a team to design, manufacture, and experiment
 The design process involved evaluating airfoil performance, calculating the blade's pitch distribution, and assessing structural limitations before manufacturing. We selected an angle of attack of approximately 8° based on the lift-to-drag characteristics of the NACA 4412 airfoil. Using the expected variation in relative wind velocity along the blade span, I calculated the required pitch angles at 20 radial stations to maintain a consistent angle of attack. We also evaluated the expected torque and root bending stress to ensure the printed blades could withstand anticipated operating loads. The final blades were manufactured using 3D printing in Accura 25 material.
 
 <div class="image-row">
-  <img src="{{ 'assets/images/Blade_Design_.jpg' | relative_url }}" alt="Wind turbine blade CAD model">
+  <img src="{{ 'assets/images/Blade_Design_.png' | relative_url }}" alt="Wind turbine blade CAD model">
 </div>
 
 ## Experimental Testing
